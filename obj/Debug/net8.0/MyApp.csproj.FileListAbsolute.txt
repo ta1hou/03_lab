@@ -1,0 +1,4 @@
+C:\Users\taihou\Desktop\шб\03\лаб\MyApp\obj\Debug\net8.0\MyApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\taihou\Desktop\шб\03\лаб\MyApp\obj\Debug\net8.0\MyApp.AssemblyInfoInputs.cache
+C:\Users\taihou\Desktop\шб\03\лаб\MyApp\obj\Debug\net8.0\MyApp.AssemblyInfo.cs
+C:\Users\taihou\Desktop\шб\03\лаб\MyApp\obj\Debug\net8.0\MyApp.csproj.CoreCompileInputs.cache
